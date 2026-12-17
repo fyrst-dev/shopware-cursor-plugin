@@ -1,6 +1,6 @@
 ---
 name: implementing-views-theme-feature
-version: 1.0.0
+version: 1.1.0
 description: Use this skill when implementing or changing a named ViewsTheme storefront feature — phrases like "cart drawer", "search overlay", "product listing", "address manager", "implement the feature page", or any work that matches a docs/features/*.md topic.
 ---
 

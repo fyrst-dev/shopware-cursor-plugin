@@ -39,7 +39,7 @@ Then open and follow:
 - `$DOCS/conventions/agent-workflow.md`
 - The matching `$DOCS/features/…` page when the goal touches a named feature
 
-Use `following-views-theme-conventions`, `building-views-theme-component`, `writing-views-theme-javascript`, `extending-views-theme-child`, or `implementing-views-theme-feature` when that skill owns the work. Prefer the `views-theme-developer` agent for storefront coding.
+Use `following-views-theme-conventions`, `building-views-theme-component`, `writing-views-theme-javascript`, `extending-views-theme-child`, `implementing-views-theme-feature`, or `migrating-views-theme-child` when that skill owns the work. Prefer the `views-theme-developer` agent for storefront coding.
 
 Child theme: new UI uses the child UX namespace; compose `<twig:ViewsTheme:…>` for parent primitives. Do not edit vendor/static-plugin ViewsTheme unless asked.
 

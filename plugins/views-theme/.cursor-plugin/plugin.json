@@ -1,6 +1,6 @@
 {
   "name": "views-theme",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "ViewsTheme storefront conventions for Shopware 6.7: UX Twig components, CVA, co-located ShopwareComponent JavaScript, child-theme workflows, and a hook that denies theme/asset builds.",
   "author": {
     "name": "Fyrst Digital"

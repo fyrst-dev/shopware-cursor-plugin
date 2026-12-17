@@ -33,6 +33,11 @@ plugins/views-theme/
 │   │   └── SKILL.md
 │   ├── implementing-views-theme-feature/
 │   │   └── SKILL.md
+│   ├── migrating-views-theme-child/
+│   │   ├── SKILL.md
+│   │   └── references/
+│   │       ├── audit-patterns.md
+│   │       └── migration-checklist.md
 │   └── writing-views-theme-javascript/
 │       └── SKILL.md
 ├── README.md
@@ -46,7 +51,7 @@ No `mcp.json`. No Claude packaging. No Cloud Agent shop scripts.
 
 | Runtime | Developer docs |
 |---------|----------------|
-| `skills/*/SKILL.md` | `README.md` |
+| `skills/*/SKILL.md`, `skills/*/references/*.md` | `README.md` |
 | `agents/views-theme-developer.md` | `AGENTS.md` (this file) |
 | `commands/vi-*.md` | `CHANGELOG.md` |
 | `rules/views-theme-critical.mdc` | |

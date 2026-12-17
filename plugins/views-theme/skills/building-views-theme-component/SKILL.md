@@ -1,6 +1,6 @@
 ---
 name: building-views-theme-component
-version: 1.0.0
+version: 1.1.0
 description: Use this skill when creating or migrating a ViewsTheme or child-theme UX Twig component — phrases like "new ViewsTheme component", "add a twig:ViewsTheme tag", "migrate this storefront include to components/", "vi_define_cva", or scaffolding UI under views/components/.
 ---
 

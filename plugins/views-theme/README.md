@@ -1,6 +1,6 @@
 # views-theme
 
-Cursor plugin for [ViewsTheme](https://github.com/fyrst-digital/views-theme) storefront work on Shopware 6.7. Ships always-on critical rules, five routing skills, a child-theme-aware agent, three `/vi-…` commands, and a hook that denies theme and asset builds.
+Cursor plugin for [ViewsTheme](https://github.com/fyrst-digital/views-theme) storefront work on Shopware 6.7. Ships always-on critical rules, six routing skills, a child-theme-aware agent, three `/vi-…` commands, and a hook that denies theme and asset builds.
 
 Convention prose is not duplicated here. Skills and the agent open ViewsTheme `docs/` — live in the project when present, otherwise the snapshot vendored under `references/docs/` (pinned in `references/docs.sha`).
 
@@ -19,6 +19,7 @@ Follow ViewsTheme conventions for this Twig change
 Add a ViewsTheme:Drawer header component
 Write the cart drawer JS
 Extend ViewsTheme from this child theme
+Migrate this child theme from ViewsTheme 2.x to 3.0
 Implement the search overlay feature
 /vi-implement
 /vi-new-component Product:Badge:Dot
@@ -35,7 +36,10 @@ Do not run `theme:compile`, storefront JS/CSS builds, or watch tasks — the `be
 | `building-views-theme-component` | New or migrated UX Twig under `views/components/` |
 | `writing-views-theme-javascript` | Co-located `ShopwareComponent` + `data-component` |
 | `extending-views-theme-child` | Child theme or shop that depends on ViewsTheme |
+| `migrating-views-theme-child` | Audit and migrate a child theme or dependent shop from ViewsTheme 2.x to 3.0 |
 | `implementing-views-theme-feature` | Named feature pages under `docs/features/` |
+
+The migration skill also checks `vendor/webflare/views-theme` directly for 3.x installs and uses the installed parent’s `UPGRADE-3.0.md` or the [online guide](https://github.com/webflare-sh/views-theme/blob/master/UPGRADE-3.0.md).
 
 Skills **route** to topic pages. They do not rewrite rule text.
 

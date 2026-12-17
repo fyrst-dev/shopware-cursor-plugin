@@ -1,6 +1,6 @@
 ---
 name: following-views-theme-conventions
-version: 1.0.0
+version: 1.1.0
 description: Use this skill when writing or reviewing ViewsTheme or child-theme storefront code and you need the convention checklist — phrases like "follow ViewsTheme conventions", "hard rules", "CVA vs CSS", "px only", "no theme compile", or before any Twig/JS/CSS change in a ViewsTheme shop.
 ---
 
