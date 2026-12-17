@@ -1,6 +1,6 @@
 ---
 name: extending-views-theme-child
-version: 1.0.0
+version: 1.1.0
 description: Use this skill when working in a ViewsTheme child theme or a Shopware shop that depends on ViewsTheme — phrases like "child theme", "extend ViewsTheme", "override a ViewsTheme component", "custom/plugins theme on ViewsTheme", or adding storefront UI that should compose parent UX tags.
 ---
 

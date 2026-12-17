@@ -60,6 +60,7 @@ body:
         - views-theme / extending-views-theme-child
         - views-theme / following-views-theme-conventions
         - views-theme / implementing-views-theme-feature
+        - views-theme / migrating-views-theme-child
         - views-theme / writing-views-theme-javascript
         - Other
     validations:

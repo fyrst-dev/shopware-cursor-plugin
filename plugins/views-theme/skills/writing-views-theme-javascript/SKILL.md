@@ -1,6 +1,6 @@
 ---
 name: writing-views-theme-javascript
-version: 1.0.0
+version: 1.1.0
 description: Use this skill when writing or changing ViewsTheme or child-theme storefront JavaScript — phrases like "ShopwareComponent", "data-component", "lazy shell", "emitQueued", "callMethod", or adding JS next to a UX Twig component.
 ---
 

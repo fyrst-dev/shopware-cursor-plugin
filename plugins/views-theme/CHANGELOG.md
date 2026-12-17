@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.0] - 2026-12-17
+
+### Added
+- `migrating-views-theme-child` skill with audit patterns and a migration checklist for child themes and shops upgrading from ViewsTheme 2.x to 3.0.
+
 ## [1.0.0] - 2026-09-26
 
 ### Added
