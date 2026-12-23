@@ -31,7 +31,7 @@ plugins/dev-tooling/
 │       ├── worktree-directives.sh      # beforeShellExecution hook on git worktree add/remove: set_project_root reminder; on enter also the repair command for an absolute gitdir pointer when the path already exists
 │       └── lib/
 │           ├── common.sh               # Shared (template-synced from templates/hooks-shared/common.sh): parse_hook_input(), load_mcp_config(), resolve_project_dir(), block_tool()
-│           └── js_binary.sh            # Shared binary-run matcher of the two JS hooks (dev-tooling-owned, not templated)
+│           └── js_binary.sh            # Shared binary-run and npm/composer script matcher of the PHP and JS hooks (dev-tooling-owned, not templated)
 │
 ├── shared/                             # SHARED FRAMEWORK (language-agnostic)
 │   ├── mcpserver_core.sh              # JSON-RPC 2.0 protocol handler + validate_tool_arguments()

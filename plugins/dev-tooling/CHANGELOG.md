@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [5.0.2] - 2026-12-23
+
+### Changed
+- **Hooks read MCP config the way the servers do.** `read_mcp_config` uses `MCP_PHP_TOOLING_CONFIG` or `MCP_JS_TOOLING_CONFIG` when set, otherwise every discovered `.mcp-<prefix>.json` deep-merged in the servers' order. A missing override file, or any discovered file that is empty or not a JSON object, reads as no config, so enforcement stays on.
+- **Hook command matching is exact.** `lib/js_binary.sh` holds the shared `COMMAND_POSITION`, `NAME_END`, `NPM_RUN` and `COMPOSER_RUN` patterns and `runs_npm_script`, so a script or binary name matches exactly, behind `NAME=value` assignments, through `npm run-script`, past valueless npm flags and `--prefix <dir>`, and through `node` for a `node_modules/.bin` binary. Composer scripts match with or without `run` or `run-script` and after global options such as `-d <dir>`.
+- **The PHP hook blocks `composer cs`, `cs-fix` and `rector-fix`.** `composer cs` and `ecs` name only `ecs_check`, `cs-fix` and `ecs-fix` only `ecs_fix`, and `rector-fix` only `rector_fix`.
+- **The JS hooks treat a `views/components` path as Storefront.** The Storefront hook blocks the components ESLint run with `eslint_check`. The Storefront `lint` and `lint-fix` blocks name both linters. Detector rows for script names the tools no longer use (`stylelint:base`, `prettier:base`, `jest:base`, `eslint:app`, `eslint:components`, `stylelint:app`, the Storefront `lint:js:app` and `lint:js:components` variants and `lint:fix`) are dropped.
+- **sessionStart decides enforcement per language.** An opted-out language loses its directive lines but keeps its scopes section. The prompt puts each routing statement on its own line, so the filter drops only the opted-out server's lines.
+
 ## [5.0.1] - 2026-10-27
 
 ### Changed

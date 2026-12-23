@@ -113,7 +113,7 @@ sessionStart:
 beforeShellExecution (Bash matcher):
   check-lifecycle-tools.sh
     → parse_hook_input() (from lib/common.sh)
-    → load_mcp_config("php-tooling") — resolves the project dir (CURSOR_PROJECT_DIR, else workspace_roots or the hook input's .cwd) and reads the enforce_mcp_tools flag
+    → load_mcp_config("php-tooling") — resolves the project dir (CURSOR_PROJECT_DIR, else workspace_roots or the hook input's .cwd) and reads the enforce_mcp_tools flag the way the servers find their config
     → pattern-matches COMMAND against blocked bash patterns
     → block_tool() writes a plain-text message to stderr and exits 2 when a pattern matches; the script exits 0 when none does
 ```
