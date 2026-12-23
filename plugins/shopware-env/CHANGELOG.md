@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.2] - 2026-12-23
+
+### Changed
+- **The lifecycle hook reads MCP config the way the servers do.** The template-synced `hooks/scripts/lib/common.sh` uses `MCP_PHP_TOOLING_CONFIG` when set, otherwise every discovered `.mcp-php-tooling.json` deep-merged in the servers' order. A missing override file, or any discovered file that is empty or not a JSON object, reads as no config, so enforcement stays on.
+
 ## [2.1.1] - 2026-10-27
 
 ### Changed
